@@ -10,7 +10,7 @@ The analysis involves the application of Poisson regression and Poisson random f
 
 - **Title:** Evaluating County-Level Lung Cancer Incidence from Environmental Radiation Exposure, PM2.5, and Other Exposures with Regression and Machine Learning Models
 - **Description:** This paper investigates the relationship between radon exposure, PM2.5 pollution, and other environmental exposures with lung cancer incidence rates. The goal is to establish a connection between these exposures and the occurrence of lung cancer.
-- **Link to Paper:** will be added
+- **Link to Paper:** https://link.springer.com/article/10.1007/s10653-023-01820-4
 
 ## Code Purpose and Features
 
